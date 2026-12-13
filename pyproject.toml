@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.140.13",
+    "httpx>=0.29.0"
+]
 
 [dependency-groups]
 dev = [
@@ -14,7 +17,7 @@ dev = [
 
 [tool.ruff]
 line-length = 125
-target-version = "py312"
+target-version = "py314"
 
 [tool.ruff.format]
 quote-style = "single"
